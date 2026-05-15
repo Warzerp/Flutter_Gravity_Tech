@@ -1,0 +1,10 @@
+import 'package:flutter/material.dart';
+/// TODO: Implementar en tarea correspondiente del backlog.
+class ProfileScreen extends StatelessWidget {
+  const ProfileScreen({super.key});
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: const Text('ProfileScreen')),
+    body: const Center(child: Text('TODO')),
+  );
+}
